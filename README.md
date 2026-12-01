@@ -1,5 +1,7 @@
 # Deploying BERT on Heroku
 
+[![CI](https://github.com/abhayraj-ai/heroku-bert-deployment/actions/workflows/ci.yml/badge.svg)](https://github.com/abhayraj-ai/heroku-bert-deployment/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Code for the medium blog post [Deploying BERT on Heroku](https://pages.github.com/).
 
 ## Local Deployment
@@ -22,3 +24,7 @@ http://localhost:5000
 
 ### License
 Please check `LICENSE` for more details.
+
+## Security
+
+Please report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
